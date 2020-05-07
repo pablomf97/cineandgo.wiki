@@ -47,3 +47,11 @@
   * [Pasos de la instalación]()
 * [Manual de uso del sistema]()
   * [Manual de usuario]()
+
+##  Conclusiones
+
+* [Cumplimiento de los objetivos del proyecto]()
+* [Esfuerzo empleado en el proyecto]()
+  * [Planificación]()
+  * [Costes]()
+* [Bibliografía y referencias]()
