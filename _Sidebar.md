@@ -1,9 +1,9 @@
 ## Introducción
 
 * [Motivación](https://github.com/pablomf97/cineandgo/wiki/1.-Introducci%C3%B3n#motivaci%C3%B3n)
-* [Objetivo del proyecto](https://github.com/pablomf97/cineandgo/wiki/Introducci%C3%B3n#objetivo-del-proyecto)
-* [Conocimientos adquiridos](https://github.com/pablomf97/cineandgo/wiki/Introducci%C3%B3n#conocimientos-adquiridos)
-* [Estructura del documento](https://github.com/pablomf97/cineandgo/wiki/Introducci%C3%B3n#estructura-del-documento)
+* [Objetivo del proyecto](https://github.com/pablomf97/cineandgo/wiki/1.-Introducci%C3%B3n#objetivo-del-proyecto)
+* [Conocimientos adquiridos](https://github.com/pablomf97/cineandgo/wiki/1.-Introducci%C3%B3n#conocimientos-adquiridos)
+* [Estructura del documento](https://github.com/pablomf97/cineandgo/wiki/1.-Introducci%C3%B3n#estructura-del-documento)
 
 ## Materias relacionadas
 
