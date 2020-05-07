@@ -7,14 +7,14 @@
 
 ## Materias relacionadas
 
-* [Conceptos]()
-* [Tecnología]()
-* [Herramientas]()
-  * [Herramientas de gestión]()
-  * [Herramientas de control de versiones]()
-  * [Herramientas de desarrollo]()
-  * [Herramientas de pruebas]()
-  * [Herramientas de documentación]()
+* [Conceptos](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#conceptos)
+* [Tecnología](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#tecnolog%C3%ADa)
+* [Herramientas](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#herramientas)
+  * [Herramientas de gestión](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#herramientas-de-gesti%C3%B3n)
+  * [Herramientas de control de versiones](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#herramientas-de-control-de-versiones)
+  * [Herramientas de desarrollo](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#herramientas-de-desarrollo)
+  * [Herramientas de pruebas](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#herramientas-de-pruebas)
+  * [Herramientas de documentación](https://github.com/pablomf97/cineandgo/wiki/2.-Materias-relacionadas#herramientas-de-documentaci%C3%B3n)
 
 ## Sistema desarrollado
 
