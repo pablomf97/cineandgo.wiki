@@ -50,8 +50,8 @@
 
 ##  Conclusiones
 
-* [Cumplimiento de los objetivos del proyecto]()
-* [Esfuerzo empleado en el proyecto]()
-  * [Planificación]()
-  * [Costes]()
-* [Bibliografía y referencias]()
+* [Cumplimiento de los objetivos del proyecto](https://github.com/pablomf97/cineandgo/wiki/4.-Conclusiones#cumplimiento-de-los-objetivos-del-proyecto)
+* [Esfuerzo empleado en el proyecto](https://github.com/pablomf97/cineandgo/wiki/4.-Conclusiones#esfuerzo-empleado-en-el-proyecto)
+  * [Planificación](https://github.com/pablomf97/cineandgo/wiki/4.-Conclusiones#planificaci%C3%B3n)
+  * [Costes](https://github.com/pablomf97/cineandgo/wiki/4.-Conclusiones#costes)
+* [Bibliografía y referencias](https://github.com/pablomf97/cineandgo/wiki/4.-Conclusiones#bibliograf%C3%ADa-y-referencias)
