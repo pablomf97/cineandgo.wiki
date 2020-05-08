@@ -26,3 +26,6 @@ Throughout the document we present the application made, exposing all its charac
 ### Keywords
 
 Framework_, _Flutter_, _Dart_, language, architecture, native application, _Android_, phones, smartphones, requirement, technology, tool.
+
+
+***
