@@ -7,6 +7,12 @@ La aplicación ha sido desarrollada en el lenguaje de programación _Dart_ y uti
 
 A lo largo del documento del documento presentamos la aplicación realizada, exponiendo todas sus características, describiendo con detalle su implementación, tecnologías, herramientas utilizadas y los requisitos principales, además de la arquitectura seguida y las pruebas realizadas al sistema.
 
+### Palabras clave
+
+_Framework_, _Flutter_, _Dart_, lenguaje, arquitectura, aplicación nativa, _Android_, teléfonos, _smartphones_, requisito, tecnología, herramienta.
+
+//TODO: Añadir más palabras clave en caso de que fuese necesario
+
 ## Abstract
 
 Nowadays, we develop much of our daily tasks through our phones and every day new applications arise to meet needs that did not exist before, whether they are shopping, leisure, and so on. For this reason the idea of this application emerges.
@@ -16,6 +22,10 @@ This _wiki_ aims to reflect the complete process related to the development of a
 The application has been developed in the _Dart_ programming language and using the _framework Flutter_, a technology created by _Google_, oriented to the development of applications for mobile devices. _Flutter_ has a great advantage over other similar technologies since it allows the creation of native applications for both _Android_ and _iOS_ (and even _web_), managing everything in the same code.
 
 Throughout the document we present the application made, exposing all its characteristics, describing in detail its implementation, technologies, tools used and the main requirements, as well as the architecture followed and the tests made to the system.
+
+### Keywords
+
+Framework_, _Flutter_, _Dart_, language, architecture, native application, _Android_, phones, smartphones, requirement, technology, tool.
 
 ***
 
