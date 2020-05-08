@@ -5,7 +5,7 @@ Esta _wiki_ tiene como objetivo reflejar el proceso completo relacionado con el 
 
 La aplicación ha sido desarrollada en el lenguaje de programación _Dart_ y utilizando el _framework Flutter_, una tecnología creada por _Google_, orientada al desarrollo de aplicaciones para dispositivos móviles. _Flutter_ tiene una gran ventaja frente a otras tecnologías similares ya que permite crear aplicaciones nativas tanto para _Android_ como _iOS_ (e incluso _web_), gestionando todo en el mismo código.
 
-A lo largo del documento del documento presentamos la aplicación realizada, exponiendo todas sus características, describiendo con detalle su implementación, tecnologías, herramientas utilizadas y los requisitos principales, además de la arquitectura seguida y las pruebas realizadas al sistema.
+A lo largo del documento presentamos la aplicación realizada, exponiendo todas sus características, describiendo con detalle su implementación, tecnologías, herramientas utilizadas y los requisitos principales, además de la arquitectura seguida y las pruebas realizadas al sistema.
 
 ### Palabras clave
 
