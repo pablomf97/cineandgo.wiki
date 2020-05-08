@@ -1,4 +1,4 @@
-## Abstracto
+## Resumen
 Actualmente desarrollamos gran parte de nuestras tareas cotidianas a través de nuestros teléfonos y diariamente surgen nuevas aplicaciones para satisfacer necesidades inexistentes anteriormente, ya sean estas comprar, ocio, etcétera. Por esta razón surge la idea de esta aplicación. 
 
 Esta _wiki_ tiene como objetivo reflejar el proceso completo relacionado con el desarrollo de una aplicación nativa para _Android_ orientada a la creación de salas de cine para personas que deseen ir acompañados. Esta aplicación hará más sencillo el hecho de encontrar un grupo de personas de gustos probablemente similares con el que ir a ver una película al cine.
