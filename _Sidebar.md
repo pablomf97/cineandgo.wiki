@@ -1,3 +1,8 @@
+## Abstracto
+
+* [Abstracto](https://github.com/pablomf97/cineandgo/wiki#abstracto)
+* [Abstract (in English)]()
+
 ## Introducción
 
 * [Motivación](https://github.com/pablomf97/cineandgo/wiki/1.-Introducci%C3%B3n#motivaci%C3%B3n)
