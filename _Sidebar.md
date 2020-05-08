@@ -1,7 +1,7 @@
 ## Abstracto
 
 * [Abstracto](https://github.com/pablomf97/cineandgo/wiki#abstracto)
-* [Abstract (in English)]()
+* [Abstract (in English)](https://github.com/pablomf97/cineandgo/wiki#abstract)
 
 ## Introducción
 
