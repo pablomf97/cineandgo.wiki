@@ -1,6 +1,6 @@
-## Abstracto
+## Resumen
 
-* [Abstracto](https://github.com/pablomf97/cineandgo/wiki#abstracto)
+* [Resumen](https://github.com/pablomf97/cineandgo/wiki#resumen)
 * [Abstract (in English)](https://github.com/pablomf97/cineandgo/wiki#abstract)
 
 ## Introducción
