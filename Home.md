@@ -11,8 +11,6 @@ A lo largo del documento presentamos la aplicación realizada, exponiendo todas 
 
 _Framework_, _Flutter_, _Dart_, lenguaje, arquitectura, aplicación nativa, _Android_, teléfonos, _smartphones_, requisito, tecnología, herramienta.
 
-//TODO: Añadir más palabras clave en caso de que fuese necesario
-
 ## Abstract
 
 Nowadays, we develop much of our daily tasks through our phones and every day new applications arise to meet needs that did not exist before, whether they are shopping, leisure, and so on. For this reason the idea of this application emerges.
