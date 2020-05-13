@@ -37,7 +37,7 @@
   * [Requisitos funcionales](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#requisitos-funcionales)
 * [Análisis del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#an%C3%A1lisis-del-sistema)
   * [Modelo estático del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#modelo-est%C3%A1tico-del-sistema)
-  * [Diseño del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#dise%C3%B1o-del-sistema)
+  * [Diseño del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#dise%C3%B1o-del-sistema---interfaz-de-usuario)
   * [Puntos de evolución](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#puntos-de-evoluci%C3%B3n)
 * [Arquitectura del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#arquitectura-del-sistema)
   * [Partes de la arquitectura](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#partes-de-la-arquitectura)
