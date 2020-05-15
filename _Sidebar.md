@@ -46,7 +46,7 @@
   * [Entorno de desarrollo](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#entorno-de-desarrollo)
 * [Pruebas del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#pruebas-del-sistema)
   * [Pruebas de unitarias y de componentes (funcionales)](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#pruebas-unitarias-y-de-componentes)
-  * [Pruebas de rendimiento](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#pruebas-de-rendimiento)
+  * [Pruebas de integración](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#pruebas-de-integraci%C3%B3n)
 * [Instalación del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#instalaci%C3%B3n-del-sistema)
   * [Requisitos](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#requisitos)
   * [Pasos de la instalación](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#pasos-de-la-instalaci%C3%B3n)
