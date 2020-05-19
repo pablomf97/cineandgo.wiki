@@ -1,1 +1,1 @@
-![Full logo](https://user-images.githubusercontent.com/26504251/81161832-8226dd80-8f8c-11ea-905c-8a713d47d722.png)
+![new logo no roll](https://user-images.githubusercontent.com/26504251/82318983-0d629300-99d1-11ea-8918-7943f32ea921.png)
