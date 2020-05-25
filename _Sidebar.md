@@ -41,7 +41,6 @@
   * [Puntos de evolución](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#puntos-de-evoluci%C3%B3n)
 * [Arquitectura del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#arquitectura-del-sistema)
   * [Partes de la arquitectura](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#partes-de-la-arquitectura)
-  * [Interacción del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#interacci%C3%B3n-del-sistema)
 * [Implementación del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#implementaci%C3%B3n-del-sistema)
   * [Entorno de desarrollo](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#entorno-de-desarrollo)
 * [Pruebas del sistema](https://github.com/pablomf97/cineandgo/wiki/3.-Sistema-desarrollado#pruebas-del-sistema)
